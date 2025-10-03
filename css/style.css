@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.Quotes h1{
+   font-family: "Anton", sans-serif;
+    font-weight: 700;
+    color: #000;
+    font-size: 80px;
+    
+}
+.Quotes p{
+    font-family: "Lora", serif;
+    font-weight: 400;
+    color: #000;
+    font-size: 30px;
+   
+
+}
+.Quotes button{
+    font-weight: 400;
+    color: #fff;
+    font-size: 13px;
+    background-color: blue;
+    padding: 1.8rem 5.5rem;
+    border: 2px #202020 solid;
+    cursor:default;
+
+}
+.Quotes button:hover{
+    background-color: green;
+}
